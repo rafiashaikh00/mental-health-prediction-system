@@ -7,17 +7,19 @@ The project brings together Machine Learning, Python backend development, and fr
 
 ## Application Preview
 
-### Home Page
-![Mental Health Signal Home Page](images/home-page.png)
-
 ### User Input Form
-![User Input Form](images/input-form.png)
+![User Input Form](images/1.input_data.png)
+### User Input Form
+![User Input Form](images/2.input_data.png)
 
 ### Prediction Result
-![Mental Health Prediction Result](images/prediction-result.png)
+![Mental Health Prediction Result](images/3.output.png)
 
 ### FastAPI Documentation
-![FastAPI Documentation](images/api-docs.png)
+![FastAPI Documentation](images/4.fast_api_doc_sucess.png) 
+4. demo of project
+proj_demo.mp4
+
 
 ## Problem Statement
 
